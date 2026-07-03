@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ApexChem | Reactivos y Equipamiento Químico de Alta Pureza</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Tienda virtual premium de reactivos químicos analíticos, solventes y equipamiento de laboratorio. Pureza certificada, cumplimiento regulatorio y fichas técnicas SDS.">
+  <meta name="keywords"
+    content="reactivos quimicos, material de laboratorio, solventes, acidos, agitador magnetico, SDS, HPLC, quimica">
+  <meta name="author" content="ApexChem Solutions">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome Icons for Lab stuff -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Background Glowing Blobs -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="header-container">
+      <a href="#" class="logo" id="nav-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 100 100" class="flask-svg">
+            <path d="M42,20 L42,35 L20,75 C16,82 22,90 30,90 L70,90 C78,90 84,82 80,75 L58,35 L58,20 Z" fill="none"
+              stroke="currentColor" stroke-width="6" stroke-linejoin="round" />
+            <line x1="38" y1="20" x2="62" y2="20" stroke="currentColor" stroke-width="6" stroke-linecap="round" />
+            <path d="M28,68 Q50,62 72,68 L77,77 C79,81 76,85 71,85 L29,85 C24,85 21,81 23,77 Z" fill="var(--primary)"
+              class="flask-liquid" />
+            <!-- Bubbles -->
+            <circle cx="45" cy="55" r="3" fill="var(--text-main)" class="bubble b1" />
+            <circle cx="55" cy="48" r="4" fill="var(--text-main)" class="bubble b2" />
+            <circle cx="50" cy="65" r="2.5" fill="var(--text-main)" class="bubble b3" />
+          </svg>
+        </div>
+        <span class="logo-text">Lab<span class="highlight">Digital</span></span>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#" class="nav-link active" data-target="home"><i class="fa-solid fa-house"></i> Inicio</a></li>
+          <li><a href="#" class="nav-link" data-target="shop" id="shop-nav-btn"><i class="fa-solid fa-flask-vial"></i>
+              Catálogo</a></li>
+          <li><a href="#" class="nav-link" data-target="calculator"><i class="fa-solid fa-calculator"></i> Calculadora
+              Lab</a></li>
+          <li><a href="#" class="nav-link" data-target="sds"><i class="fa-solid fa-file-shield"></i> Hojas SDS</a></li>
+          <li><a href="#" class="nav-link" data-target="contacto"><i class="fa-solid fa-circle-info"></i>
+              Regulaciones</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-btn" id="open-cart-btn" aria-label="Abrir Carrito">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main View Containers (SPA) -->
+  <main>
+
+    <!-- 1. HOME VIEW -->
+    <section id="view-home" class="view-section active">
+      <div class="hero-section">
+        <div class="hero-content">
+          <div class="tagline">
+            <span class="badge"><i class="fa-solid fa-certificate text-primary"></i> Estándar de Laboratorio ACS &
+              HPLC</span>
+          </div>
+          <h1>Pureza Molecular sin Concesiones</h1>
+          <p class="hero-desc">Reactivos químicos certificados, disolventes espectroscópicos de alta pureza y
+            equipamiento analítico especializado con entrega regulatoria garantizada.</p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary btn-lg" onclick="navigateTo('shop')">
+              <i class="fa-solid fa-search"></i> Explorar Catálogo
+            </button>
+            <button class="btn btn-outline btn-lg" onclick="navigateTo('calculator')">
+              <i class="fa-solid fa-compass-drafting"></i> Calculadora Molar
+            </button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="flask-3d-container">
+            <!-- Simulated floating elements -->
+            <div class="glass-orb orb-1"></div>
+            <div class="glass-orb orb-2"></div>
+            <div class="chemical-mesh">
+              <!-- Visual vector grid of a carbon ring or molecule -->
+              <svg viewBox="0 0 200 200" class="molecular-svg">
+                <!-- Outer connections -->
+                <line x1="100" y1="30" x2="150" y2="60" stroke="rgba(0, 255, 102, 0.4)" stroke-width="2"
+                  stroke-dasharray="4,4" />
+                <line x1="150" y1="60" x2="150" y2="120" stroke="rgba(0, 210, 255, 0.4)" stroke-width="2" />
+                <line x1="150" y1="120" x2="100" y2="150" stroke="rgba(0, 210, 255, 0.4)" stroke-width="2" />
+                <line x1="100" y1="150" x2="50" y2="120" stroke="rgba(0, 210, 255, 0.4)" stroke-width="2" />
+                <line x1="50" y1="120" x2="50" y2="60" stroke="rgba(0, 210, 255, 0.4)" stroke-width="2" />
+                <line x1="50" y1="60" x2="100" y2="30" stroke="rgba(0, 255, 102, 0.4)" stroke-width="2"
+                  stroke-dasharray="4,4" />
+
+                <!-- Atoms -->
+                <circle cx="100" cy="30" r="12" fill="var(--primary)" />
+                <text x="100" y="34" font-family="sans-serif" font-size="11" fill="var(--bg-dark)" text-anchor="middle"
+                  font-weight="bold">N</text>
+
+                <circle cx="150" cy="60" r="10" fill="var(--secondary)" />
+                <text x="150" y="64" font-family="sans-serif" font-size="11" fill="var(--bg-dark)" text-anchor="middle"
+                  font-weight="bold">C</text>
+
+                <circle cx="150" cy="120" r="10" fill="var(--secondary)" />
+                <text x="150" y="124" font-family="sans-serif" font-size="11" fill="var(--bg-dark)" text-anchor="middle"
+                  font-weight="bold">C</text>
+
+                <circle cx="100" cy="150" r="10" fill="var(--secondary)" />
+                <text x="100" y="154" font-family="sans-serif" font-size="11" fill="var(--bg-dark)" text-anchor="middle"
+                  font-weight="bold">C</text>
+
+                <circle cx="50" cy="120" r="10" fill="var(--secondary)" />
+                <text x="50" y="124" font-family="sans-serif" font-size="11" fill="var(--bg-dark)" text-anchor="middle"
+                  font-weight="bold">C</text>
+
+                <circle cx="50" cy="60" r="10" fill="var(--secondary)" />
+                <text x="50" y="64" font-family="sans-serif" font-size="11" fill="var(--bg-dark)" text-anchor="middle"
+                  font-weight="bold">C</text>
+
+                <!-- Functional Groups -->
+                <line x1="100" y1="30" x2="100" y2="5" stroke="var(--primary)" stroke-width="2" />
+                <circle cx="100" cy="5" r="6" fill="var(--text-main)" />
+
+                <line x1="150" y1="60" x2="180" y2="50" stroke="var(--secondary)" stroke-width="2" />
+                <circle cx="180" cy="50" r="8" fill="var(--danger)" />
+                <text x="180" y="53" font-family="sans-serif" font-size="8" fill="var(--text-main)" text-anchor="middle"
+                  font-weight="bold">OH</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Categories Quick Selection -->
+      <div class="home-categories">
+        <h2 class="section-title text-center">Nuestras Divisiones de Productos</h2>
+        <p class="section-subtitle text-center">Material y reactivos suministrados bajo rigurosos protocolos de cadena
+          de custodia.</p>
+
+        <div class="category-grid">
+          <div class="category-card" onclick="selectCategory('reactivos')">
+            <div class="card-icon"><i class="fa-solid fa-vial-virus"></i></div>
+            <h3>Reactivos y Ácidos</h3>
+            <p>Reactivos puros grado ACS, bases y ácidos concentrados para síntesis y análisis cualitativo.</p>
+            <span class="card-link">Ver Reactivos <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+
+          <div class="category-card" onclick="selectCategory('solventes')">
+            <div class="card-icon"><i class="fa-solid fa-droplet"></i></div>
+            <h3>Solventes Orgánicos</h3>
+            <p>Disolventes anhidros y solventes grado HPLC/espectroscópico con contenido de humedad mínimo.</p>
+            <span class="card-link">Ver Solventes <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+
+          <div class="category-card" onclick="selectCategory('equipamiento')">
+            <div class="card-icon"><i class="fa-solid fa-microscope"></i></div>
+            <h3>Equipamiento de Lab</h3>
+            <p>Sistemas de agitación magnética, calefacción digital, balanzas y hardware analítico.</p>
+            <span class="card-link">Ver Equipos <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+
+          <div class="category-card" onclick="selectCategory('vidriaria')">
+            <div class="card-icon"><i class="fa-solid fa-wine-glass-empty"></i></div>
+            <h3>Vidriería Científica</h3>
+            <p>Vasos, probetas, buretas y matraces Erlenmeyer fabricados en vidrio borosilicato 3.3 de grado A.</p>
+            <span class="card-link">Ver Vidriería <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust Badges & Safety Protocol -->
+      <div class="safety-features">
+        <div class="feature-item">
+          <i class="fa-solid fa-shield-halved"></i>
+          <h4>Cumplimiento Legal GHS</h4>
+          <p>Toda la mercancía incluye etiquetas conformes al Sistema Globalmente Armonizado y hojas de seguridad SDS
+            actualizadas.</p>
+        </div>
+        <div class="feature-item">
+          <i class="fa-solid fa-temperature-arrow-down"></i>
+          <h4>Logística Especializada</h4>
+          <p>Transporte refrigerado y con embalaje homologado ONU para sustancias de manejo controlado.</p>
+        </div>
+        <div class="feature-item">
+          <i class="fa-solid fa-flask"></i>
+          <h4>Pureza Analítica Garantizada</h4>
+          <p>Lotes probados internamente por cromatografía y espectrometría con emisión de certificados COA.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SHOP VIEW -->
+    <section id="view-shop" class="view-section">
+      <div class="shop-layout">
+        <!-- Sidebar Filters -->
+        <aside class="filters-sidebar">
+          <div class="filter-group">
+            <h3>Buscador Avanzado</h3>
+            <div class="search-input-wrapper">
+              <input type="text" id="shop-search" placeholder="Buscar por Nombre, CAS o Fórmula...">
+              <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <h3>Categorías</h3>
+            <div class="radio-buttons-container">
+              <label class="filter-radio">
+                <input type="radio" name="category-filter" value="all" checked>
+                <span class="radio-label">Todos los Productos</span>
+              </label>
+              <label class="filter-radio">
+                <input type="radio" name="category-filter" value="reactivos">
+                <span class="radio-label">Reactivos</span>
+              </label>
+              <label class="filter-radio">
+                <input type="radio" name="category-filter" value="solventes">
+                <span class="radio-label">Solventes</span>
+              </label>
+              <label class="filter-radio">
+                <input type="radio" name="category-filter" value="equipamiento">
+                <span class="radio-label">Equipos de Laboratorio</span>
+              </label>
+              <label class="filter-radio">
+                <input type="radio" name="category-filter" value="vidriaria">
+                <span class="radio-label">Vidriería de Precisión</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <h3>Peligrosidad GHS</h3>
+            <div class="hazard-filter-pills" id="hazard-filters-container">
+              <button class="hazard-pill-btn" data-hazard="flammable" title="Inflamable">
+                <i class="fa-solid fa-fire text-danger"></i> Inflamable
+              </button>
+              <button class="hazard-pill-btn" data-hazard="corrosive" title="Corrosivo">
+                <i class="fa-solid fa-soap text-warning"></i> Corrosivo
+              </button>
+              <button class="hazard-pill-btn" data-hazard="toxic" title="Tóxico / Nocivo">
+                <i class="fa-solid fa-skull-crossbones"></i> Tóxico
+              </button>
+              <button class="hazard-pill-btn" data-hazard="environmental" title="Peligro Ambiental">
+                <i class="fa-solid fa-fish-fins text-secondary"></i> Ambiental
+              </button>
+              <button class="hazard-pill-btn" data-hazard="oxidizing" title="Comburente">
+                <i class="fa-solid fa-circle-radiation"></i> Comburente
+              </button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <h3>Grado de Pureza</h3>
+            <div class="checkbox-buttons-container">
+              <label class="filter-checkbox">
+                <input type="checkbox" name="purity-filter" value="ACS">
+                <span class="checkbox-label">Grado ACS</span>
+              </label>
+              <label class="filter-checkbox">
+                <input type="checkbox" name="purity-filter" value="HPLC">
+                <span class="checkbox-label">Grado HPLC</span>
+              </label>
+              <label class="filter-checkbox">
+                <input type="checkbox" name="purity-filter" value="Clase A">
+                <span class="checkbox-label">Clase A (Vidrio)</span>
+              </label>
+            </div>
+          </div>
+
+          <button class="btn btn-outline btn-block" id="clear-filters-btn">
+            <i class="fa-solid fa-filter-circle-xmark"></i> Restablecer Filtros
+          </button>
+        </aside>
+
+        <!-- Product Catalog Results -->
+        <div class="products-container">
+          <div class="products-header">
+            <h2>Catálogo Científico</h2>
+            <div class="sort-selector">
+              <label for="shop-sort">Ordenar por:</label>
+              <select id="shop-sort" class="select-styled">
+                <option value="default">Relevancia</option>
+                <option value="price-asc">Precio: Menor a Mayor</option>
+                <option value="price-desc">Precio: Mayor a Menor</option>
+                <option value="name-asc">Nombre: A - Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="product-grid" id="product-grid">
+            <!-- Dynamically populated by app.js -->
+          </div>
+
+          <div id="no-products-message" class="no-results hidden">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <h3>No se encontraron productos</h3>
+            <p>Intenta cambiar los parámetros de búsqueda o limpiar los filtros.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. LABORATORY CALCULATOR VIEW -->
+    <section id="view-calculator" class="view-section">
+      <div class="calculator-container">
+        <div class="calculator-header">
+          <h2>Centro de Cálculo de Soluciones</h2>
+          <p>Herramienta analítica interactiva para preparar concentraciones y diluciones volumétricas en tu
+            laboratorio.</p>
+        </div>
+
+        <div class="calc-tabs">
+          <button class="calc-tab-btn active" data-calc="dilution">Dilución ($C_1 V_1 = C_2 V_2$)</button>
+          <button class="calc-tab-btn" data-calc="molarity">Preparación de Molaridad ($M = n / V$)</button>
+        </div>
+
+        <!-- CALCULATOR DILUTION -->
+        <div class="calc-content active" id="calc-dilution">
+          <div class="calc-grid">
+            <div class="calc-form">
+              <h3>Calcular Dilución Química</h3>
+              <p class="calc-description">Ingresa tres de los cuatro valores para obtener el parámetro restante.</p>
+
+              <div class="input-row">
+                <div class="input-field">
+                  <label for="dil-c1">Concentración Inicial ($C_1$)</label>
+                  <div class="unit-input">
+                    <input type="number" id="dil-c1" step="any" placeholder="Ej: 12">
+                    <select id="dil-c1-unit" class="unit-select">
+                      <option value="M">Molar (M)</option>
+                      <option value="N">Normal (N)</option>
+                      <option value="pct">% p/v o p/p</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="input-field">
+                  <label for="dil-v1">Volumen Inicial ($V_1$)</label>
+                  <div class="unit-input">
+                    <input type="number" id="dil-v1" step="any" placeholder="Ej: 10">
+                    <select id="dil-v1-unit" class="unit-select">
+                      <option value="mL">mililitros (mL)</option>
+                      <option value="L">litros (L)</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="input-row">
+                <div class="input-field">
+                  <label for="dil-c2">Concentración Final ($C_2$)</label>
+                  <div class="unit-input">
+                    <input type="number" id="dil-c2" step="any" placeholder="Ej: 1">
+                    <select id="dil-c2-unit" class="unit-select">
+                      <option value="M">Molar (M)</option>
+                      <option value="N">Normal (N)</option>
+                      <option value="pct">% p/v o p/p</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="input-field">
+                  <label for="dil-v2">Volumen Final ($V_2$)</label>
+                  <div class="unit-input">
+                    <input type="number" id="dil-v2" step="any" placeholder="Calcular...">
+                    <select id="dil-v2-unit" class="unit-select">
+                      <option value="mL">mililitros (mL)</option>
+                      <option value="L">litros (L)</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="calc-buttons">
+                <button class="btn btn-primary" id="btn-calculate-dilution">
+                  <i class="fa-solid fa-gears"></i> Calcular
+                </button>
+                <button class="btn btn-outline" id="btn-reset-dilution">Limpiar</button>
+              </div>
+            </div>
+
+            <!-- Dilution Explanation / Graphic -->
+            <div class="calc-result-display" id="dilution-result-box">
+              <div class="result-placeholder">
+                <i class="fa-solid fa-flask-vial placeholder-icon"></i>
+                <p>Ingresa tres variables y haz clic en Calcular.</p>
+              </div>
+              <div class="result-real hidden" id="dilution-result-content">
+                <h3>Resultado del Cálculo</h3>
+                <div class="final-value" id="dil-result-val">--</div>
+                <p class="final-desc" id="dil-result-desc">--</p>
+                <div class="dilution-steps">
+                  <h4>Pasos para la preparación:</h4>
+                  <ol id="dilution-steps-list">
+                    <!-- Loaded dynamically -->
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CALCULATOR MOLARITY -->
+        <div class="calc-content" id="calc-molarity">
+          <div class="calc-grid">
+            <div class="calc-form">
+              <h3>Preparación de Disolución Molar</h3>
+              <p class="calc-description">Calcula la masa de soluto necesaria para obtener una concentración molar
+                específica en un volumen determinado.</p>
+
+              <!-- Auto load from database -->
+              <div class="input-field">
+                <label for="molar-solute-preset">Autocompletar Soluto desde la Tienda</label>
+                <select id="molar-solute-preset" class="select-styled full-width">
+                  <option value="custom">-- Introducir masa molar manualmente --</option>
+                  <!-- Populated by JS -->
+                </select>
+              </div>
+
+              <div class="input-row">
+                <div class="input-field">
+                  <label for="molar-mw">Masa Molar (Peso Molecular)</label>
+                  <div class="unit-input">
+                    <input type="number" id="molar-mw" step="any" placeholder="Ej: 40.00">
+                    <span class="input-addon">g/mol</span>
+                  </div>
+                </div>
+                <div class="input-field">
+                  <label for="molar-purity">Pureza del Reactivo original</label>
+                  <div class="unit-input">
+                    <input type="number" id="molar-purity" step="any" value="100" placeholder="Ej: 98">
+                    <span class="input-addon">% p/p</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="input-row">
+                <div class="input-field">
+                  <label for="molar-target-conc">Concentración Deseada</label>
+                  <div class="unit-input">
+                    <input type="number" id="molar-target-conc" step="any" placeholder="Ej: 0.5">
+                    <span class="input-addon">M (mol/L)</span>
+                  </div>
+                </div>
+                <div class="input-field">
+                  <label for="molar-target-vol">Volumen de Disolución</label>
+                  <div class="unit-input">
+                    <input type="number" id="molar-target-vol" step="any" placeholder="Ej: 250">
+                    <select id="molar-target-vol-unit" class="unit-select">
+                      <option value="mL">mL</option>
+                      <option value="L">L</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="calc-buttons">
+                <button class="btn btn-primary" id="btn-calculate-molarity">
+                  <i class="fa-solid fa-gears"></i> Calcular Masa
+                </button>
+                <button class="btn btn-outline" id="btn-reset-molarity">Limpiar</button>
+              </div>
+            </div>
+
+            <!-- Molarity Explanation / Graphic -->
+            <div class="calc-result-display" id="molarity-result-box">
+              <div class="result-placeholder">
+                <i class="fa-solid fa-scale-balanced placeholder-icon"></i>
+                <p>Completa las especificaciones químicas para calcular la masa requerida.</p>
+              </div>
+              <div class="result-real hidden" id="molarity-result-content">
+                <h3>Masa del Soluto Requerida</h3>
+                <div class="final-value" id="molar-result-val">--</div>
+                <p class="final-desc" id="molar-result-desc">--</p>
+                <div class="dilution-steps">
+                  <h4>Protocolo de Pesaje y Mezcla:</h4>
+                  <ol id="molarity-steps-list">
+                    <!-- Loaded dynamically -->
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. SDS SHEETS VIEW -->
+    <section id="view-sds" class="view-section">
+      <div class="sds-container">
+        <div class="sds-header">
+          <h2>Hojas de Datos de Seguridad (SDS)</h2>
+          <p>Accede, visualiza y simula la descarga de fichas internacionales de seguridad (MSDS/SDS) conformes con el
+            GHS/SGA.</p>
+        </div>
+
+        <div class="sds-search-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="sds-search-input" placeholder="Buscar reactivo por nombre o CAS...">
+        </div>
+
+        <div class="sds-table-wrapper">
+          <table class="sds-table">
+            <thead>
+              <tr>
+                <th>Producto Químico</th>
+                <th>Fórmula</th>
+                <th>Número CAS</th>
+                <th>Indicadores GHS</th>
+                <th class="text-center">Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="sds-table-body">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT & REGULATIONS VIEW -->
+    <section id="view-contacto" class="view-section">
+      <div class="contact-layout">
+        <!-- Compliance guidelines first -->
+        <div class="compliance-info">
+          <h2>Información y Regulaciones de Venta</h2>
+          <p>Debido a la naturaleza de los reactivos químicos, la compra de ciertas sustancias reguladas (ácidos
+            concentrados, precursores controlados) está sujeta a políticas estrictas de seguridad nacional y salud
+            pública.</p>
+
+          <div class="compliance-card">
+            <div class="card-header">
+              <i class="fa-solid fa-circle-exclamation text-warning"></i>
+              <h3>Requisitos para Sustancias Controladas</h3>
+            </div>
+            <div class="card-content">
+              <ul>
+                <li><i class="fa-solid fa-check"></i> <strong>Registro Institucional</strong>: Solo realizamos envíos de
+                  sustancias activas a laboratorios universitarios, clínicos o industriales registrados.</li>
+                <li><i class="fa-solid fa-check"></i> <strong>Licencia Especial</strong>: Ácidos como el clorhídrico y
+                  bases como el hidróxido de sodio requieren la carga en el checkout de la declaración jurada de fin de
+                  uso.</li>
+                <li><i class="fa-solid fa-check"></i> <strong>Dirección de Entrega</strong>: No se permite la entrega en
+                  direcciones residenciales. La entrega se realiza a través de empresas transportistas certificadas para
+                  materiales peligrosos (HazMat).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="regulatory-standards">
+            <h3>Estándares que Cumplimos</h3>
+            <div class="standards-grid">
+              <div class="standard-logo">
+                <i class="fa-solid fa-industry"></i>
+                <span>OSHA Compliant</span>
+              </div>
+              <div class="standard-logo">
+                <i class="fa-solid fa-earth-americas"></i>
+                <span>GHS / SGA Standard</span>
+              </div>
+              <div class="standard-logo">
+                <i class="fa-solid fa-truck-ramp-box"></i>
+                <span>ONU Hazardous Transport</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-container">
+          <h2>Contacto del Oficial de Cumplimiento</h2>
+          <p>Para consultas sobre cotizaciones por lote, pedidos gubernamentales o acreditaciones regulatorias.</p>
+
+          <form class="contact-form"
+            onsubmit="event.preventDefault(); alert('Mensaje enviado. Nuestro Oficial de Cumplimiento Técnico responderá en un plazo de 24 horas.'); this.reset();">
+            <div class="input-field">
+              <label for="contact-name">Nombre Completo / Representante</label>
+              <input type="text" id="contact-name" required placeholder="Dr(a). Ana Martínez">
+            </div>
+
+            <div class="input-field">
+              <label for="contact-institution">Institución o Empresa</label>
+              <input type="text" id="contact-institution" required placeholder="Universidad Nacional - Depto. Orgánica">
+            </div>
+
+            <div class="input-field">
+              <label for="contact-email">Correo Electrónico Institucional</label>
+              <input type="email" id="contact-email" required placeholder="a.martinez@universidad.edu">
+            </div>
+
+            <div class="input-field">
+              <label for="contact-msg">Detalle de la Consulta Regulatoria o Cotización</label>
+              <textarea id="contact-msg" rows="5" required
+                placeholder="Escriba los códigos de producto, volúmenes de compra y justificación de uso..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Enviar Solicitud Técnica</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footnotes / Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <p>&copy; 2026 ApexChem Solutions S.A. Todos los derechos reservados.</p>
+        <p class="footer-small">Toda venta de químicos está regida por las directivas nacionales de control de
+          precursores y solventes de uso dual.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" onclick="navigateTo('contacto')">Términos Regulatorios</a>
+        <a href="#" onclick="navigateTo('sds')">Fichas SDS</a>
+        <a href="#" onclick="navigateTo('contacto')">Contacto Técnico</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MODALS & SLIDERS ================= -->
+
+  <!-- A. PRODUCT DETAILS MODAL -->
+  <div class="modal-overlay" id="product-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="close-product-modal" aria-label="Cerrar modal">&times;</button>
+
+      <div class="modal-product-layout">
+        <div class="modal-product-visual">
+          <div class="product-svg-display" id="modal-product-icon">
+            <!-- Dynamically populated flask with colors -->
+          </div>
+          <div class="modal-ghs-labels" id="modal-ghs-labels">
+            <!-- GHS Labels dynamically injected -->
+          </div>
+        </div>
+
+        <div class="modal-product-info">
+          <span class="badge" id="modal-product-purity">--</span>
+          <h2 id="modal-product-name">--</h2>
+          <div class="molecular-info">
+            <span class="mol-item"><strong>Fórmula:</strong> <span id="modal-product-formula">--</span></span>
+            <span class="mol-item"><strong>CAS:</strong> <span id="modal-product-cas">--</span></span>
+            <span class="mol-item"><strong>Masa Molar:</strong> <span id="modal-product-mw">--</span></span>
+          </div>
+
+          <p class="product-description" id="modal-product-desc">--</p>
+
+          <div class="technical-tabs">
+            <div class="tab-selectors">
+              <button class="tech-tab-btn active" data-tab="details-storage">Manejo y Almacén</button>
+              <button class="tech-tab-btn" data-tab="details-safety">Seguridad (H / P)</button>
+            </div>
+            <div class="tab-panels">
+              <div class="tab-panel active" id="details-storage">
+                <p><strong>Almacenamiento:</strong> <span id="modal-storage-info">--</span></p>
+                <p><strong>Densidad:</strong> <span id="modal-density-info">--</span> | <strong>P. Ebullición:</strong>
+                  <span id="modal-boiling-info">--</span>
+                </p>
+              </div>
+              <div class="tab-panel" id="details-safety">
+                <p class="hazard-code danger"><i class="fa-solid fa-triangle-exclamation"></i> <span
+                    id="modal-h-phrases">--</span></p>
+                <p class="hazard-code alert"><i class="fa-solid fa-hand-holding-medical"></i> <span
+                    id="modal-p-phrases">--</span></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-purchase-bar">
+            <div class="price-display">
+              <span class="price" id="modal-product-price">--</span>
+              <span class="unit" id="modal-product-unit">--</span>
+            </div>
+            <div class="purchase-controls">
+              <div class="quantity-selector">
+                <button class="qty-btn" id="modal-qty-minus">-</button>
+                <input type="number" id="modal-qty-input" value="1" min="1">
+                <button class="qty-btn" id="modal-qty-plus">+</button>
+              </div>
+              <button class="btn btn-primary" id="modal-add-to-cart">
+                <i class="fa-solid fa-cart-plus"></i> Añadir
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- B. SHOPPING CART DRAWER (SLIDE-OUT) -->
+  <div class="cart-drawer-overlay" id="cart-drawer-overlay">
+    <div class="cart-drawer" id="cart-drawer">
+      <div class="cart-drawer-header">
+        <h2><i class="fa-solid fa-cart-flatbed-suitcases"></i> Carrito de Compra</h2>
+        <button class="close-cart" id="close-cart-btn" aria-label="Cerrar Carrito">&times;</button>
+      </div>
+
+      <div class="cart-drawer-content">
+        <div class="cart-items-wrapper" id="cart-items-container">
+          <!-- Populated by JS -->
+          <div class="empty-cart-message">
+            <i class="fa-solid fa-dolly"></i>
+            <p>Tu carrito científico está vacío.</p>
+            <button class="btn btn-outline" onclick="navigateTo('shop'); toggleCart(false);">Ir a Catálogo</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="cart-drawer-footer">
+        <div class="cart-summary">
+          <div class="summary-line">
+            <span>Subtotal:</span>
+            <span class="total-price" id="cart-subtotal">$0.00</span>
+          </div>
+          <div class="summary-line regulatory-note">
+            <i class="fa-solid fa-circle-exclamation text-warning"></i>
+            <span>Sujeto a verificación de permisos de uso científico.</span>
+          </div>
+        </div>
+        <div class="cart-actions">
+          <button class="btn btn-block btn-primary" id="go-to-checkout-btn">
+            Proceder al Checkout de Seguridad <i class="fa-solid fa-arrow-right-long"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- C. COMPLIANCE CHECKOUT MODAL -->
+  <div class="modal-overlay" id="checkout-modal">
+    <div class="modal-card max-w-lg">
+      <button class="modal-close" id="close-checkout-modal">&times;</button>
+
+      <div class="checkout-form-wrapper">
+        <div class="checkout-header">
+          <i class="fa-solid fa-file-signature text-primary icon-lg"></i>
+          <h2>Declaración y Registro de Sustancias</h2>
+          <p>Para completar el pedido, por favor ingrese las credenciales de su laboratorio.</p>
+        </div>
+
+        <form id="checkout-form" class="checkout-form" onsubmit="submitOrder(event)">
+          <div class="form-section">
+            <h3>1. Datos de la Institución Autorizada</h3>
+            <div class="input-field">
+              <label for="chk-institution">Razón Social del Laboratorio / Empresa *</label>
+              <input type="text" id="chk-institution" required
+                placeholder="Ej: Laboratorios Farmacéuticos Quantum S.A.">
+            </div>
+            <div class="input-row">
+              <div class="input-field">
+                <label for="chk-taxid">Identificación Fiscal / RIF *</label>
+                <input type="text" id="chk-taxid" required placeholder="J-12345678-9">
+              </div>
+              <div class="input-field">
+                <label for="chk-license">Licencia de Manejo Químico *</label>
+                <input type="text" id="chk-license" required placeholder="REG-QUIM-2026-X8">
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3>2. Dirección de Entrega Autorizada (No Residencial)</h3>
+            <div class="input-field">
+              <label for="chk-address">Calle, Edificio y Departamento de Investigación *</label>
+              <input type="text" id="chk-address" required
+                placeholder="Av. Principal de Ciencias, Edif. Centauro, Lab 4">
+            </div>
+            <div class="input-row">
+              <div class="input-field">
+                <label for="chk-city">Ciudad *</label>
+                <input type="text" id="chk-city" required placeholder="Ciudad de México">
+              </div>
+              <div class="input-field">
+                <label for="chk-postal">Código Postal *</label>
+                <input type="text" id="chk-postal" required placeholder="06700">
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3>3. Justificación de Uso y Firma</h3>
+            <div class="input-field">
+              <label for="chk-purpose">Uso Detallado de los Compuestos *</label>
+              <select id="chk-purpose" required class="select-styled full-width">
+                <option value="" disabled selected>-- Seleccione una justificación oficial --</option>
+                <option value="research">Investigación Académica / Desarrollo Científico</option>
+                <option value="qc">Control de Calidad Industrial</option>
+                <option value="analysis">Ensayos de Diagnóstico Clínico</option>
+                <option value="education">Docencia en Nivel Superior</option>
+              </select>
+            </div>
+            <label class="compliance-checkbox-label">
+              <input type="checkbox" required id="chk-declare">
+              <span class="compliance-text">Declaro que los reactivos solicitados serán manipulados bajo normas OSHA/SGA
+                por personal cualificado y no se desviarán a actividades ilegales.</span>
+            </label>
+          </div>
+
+          <div class="checkout-payment-summary">
+            <div class="summary-row">
+              <span>Total a pagar:</span>
+              <strong id="checkout-total-price">$0.00</strong>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block btn-lg" id="btn-submit-order">
+            <i class="fa-solid fa-credit-card"></i> Firmar y Simular Transacción
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- D. ORDER SUCCESS MODAL -->
+  <div class="modal-overlay" id="success-modal">
+    <div class="modal-card text-center max-w-md">
+      <div class="success-animation-wrapper">
+        <div class="checkmark-circle">
+          <div class="checkmark draw"></div>
+        </div>
+      </div>
+
+      <h2 class="text-primary">Pedido Registrado con Éxito</h2>
+      <p class="success-subtitle">Código de Pedido: <strong id="success-order-id">ORD-72361</strong></p>
+
+      <div class="order-receipt-summary" id="success-receipt-details">
+        <!-- Injected order summary -->
+      </div>
+
+      <div class="alert-box success-alert">
+        <i class="fa-solid fa-circle-check"></i>
+        <p>Nuestro Oficial de Seguridad ha recibido los detalles y ha validado el número de licencia. Su envío será
+          empacado bajo la normativa de transporte de sustancias peligrosas ONU.</p>
+      </div>
+
+      <button class="btn btn-primary btn-block" id="close-success-btn">Finalizar e Ir a la Tienda</button>
+    </div>
+  </div>
+
+  <!-- E. SDS VIEWER MODAL -->
+  <div class="modal-overlay" id="sds-modal">
+    <div class="modal-card max-w-lg">
+      <button class="modal-close" id="close-sds-modal">&times;</button>
+      <div class="sds-viewer-content" id="sds-viewer-content">
+        <!-- Dynamically rendering a high-quality SDS sheet mockup -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
